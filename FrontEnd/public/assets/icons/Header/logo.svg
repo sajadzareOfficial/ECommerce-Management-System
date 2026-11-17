@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+<title id="title">Sajad Zare — crowned S emblem</title>
+<desc id="desc">A sculpted chrome S with a jeweled crown, luminous black-hole vortex and a diagonal violet-to-cyan orbital ring. Transparent background.</desc>
+<defs>
+  <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f8fbff"/><stop offset=".12" stop-color="#7d879d"/>
+    <stop offset=".27" stop-color="#20263a"/><stop offset=".43" stop-color="#dce5f5"/>
+    <stop offset=".56" stop-color="#4d5870"/><stop offset=".73" stop-color="#11172a"/>
+    <stop offset=".88" stop-color="#aebbd2"/><stop offset="1" stop-color="#f7fbff"/>
+  </linearGradient>
+  <linearGradient id="chromeSide" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#30364c"/><stop offset=".5" stop-color="#090d1b"/><stop offset="1" stop-color="#69748c"/>
+  </linearGradient>
+  <linearGradient id="neon" x1="0" y1="0" x2="1" y2=".2">
+    <stop offset="0" stop-color="#9c35ff"/><stop offset=".34" stop-color="#e1baff"/>
+    <stop offset=".62" stop-color="#7b65ff"/><stop offset="1" stop-color="#25d9ff"/>
+  </linearGradient>
+  <linearGradient id="crownMetal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fff"/><stop offset=".2" stop-color="#bca5ff"/>
+    <stop offset=".48" stop-color="#3d315f"/><stop offset=".72" stop-color="#d8d5ff"/>
+    <stop offset="1" stop-color="#29cfff"/>
+  </linearGradient>
+  <radialGradient id="hole">
+    <stop offset="0" stop-color="#000008"/><stop offset=".43" stop-color="#02030d"/>
+    <stop offset=".58" stop-color="#08071b"/><stop offset=".68" stop-color="#32105c"/>
+    <stop offset=".77" stop-color="#a33aff" stop-opacity=".72"/>
+    <stop offset=".86" stop-color="#236dff" stop-opacity=".4"/><stop offset="1" stop-color="#14cfff" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="bloom" x="-70%" y="-70%" width="240%" height="240%">
+    <feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="13" result="b"/>
+    <feOffset dy="12" result="o"/><feComponentTransfer><feFuncA type="linear" slope=".65"/></feComponentTransfer>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <clipPath id="vortexClip"><ellipse cx="400" cy="435" rx="280" ry="290"/></clipPath>
+</defs>
+
+<!-- Black-hole vortex: all shapes float on transparency -->
+<g>
+  <ellipse cx="400" cy="435" rx="282" ry="294" fill="url(#hole)" opacity=".92"/>
+  <g fill="none" stroke-linecap="round" filter="url(#bloom)">
+    <path d="M150 455 C177 265 352 154 520 215 C669 269 715 421 625 560" stroke="#842cff" stroke-width="18" opacity=".55"/>
+    <path d="M166 488 C219 303 375 212 531 264 C643 301 675 412 605 520" stroke="#1e8cff" stroke-width="11" opacity=".55"/>
+  </g>
+  <g fill="none" stroke-linecap="round" clip-path="url(#vortexClip)">
+    <path d="M104 485 C179 285 345 187 518 233 C652 269 706 383 650 515" stroke="#a83cff" stroke-width="5" opacity=".85"/>
+    <path d="M126 527 C205 342 367 245 522 286 C633 316 664 411 615 500" stroke="#5d45ff" stroke-width="3" opacity=".8"/>
+    <path d="M165 558 C249 390 385 310 515 335 C592 350 623 412 587 471" stroke="#27cfff" stroke-width="2.5" opacity=".72"/>
+    <path d="M680 335 C579 210 406 180 272 251 C178 301 139 392 157 473" stroke="#d7b5ff" stroke-width="2" opacity=".45"/>
+  </g>
+  <ellipse cx="405" cy="430" rx="112" ry="148" fill="#01020a" opacity=".88" transform="rotate(22 405 430)"/>
+  <ellipse cx="405" cy="430" rx="132" ry="166" fill="none" stroke="url(#neon)" stroke-width="3" opacity=".3" transform="rotate(22 405 430)"/>
+</g>
+
+<!-- Rear edge of the orbital ring -->
+<path d="M123 570 C255 465 478 348 674 302 C726 290 746 315 708 350"
+      fill="none" stroke="#6424ff" stroke-width="25" opacity=".35" filter="url(#bloom)"/>
+
+<!-- Sculpted S body -->
+<g filter="url(#shadow)">
+  <!-- dark extruded lower edge -->
+  <path d="M588 274 L307 274 Q262 274 235 309 L203 351 Q185 376 216 393
+    L474 522 Q506 539 477 563 L257 688 Q226 706 252 730 L292 764
+    Q315 784 346 766 L610 614 Q676 576 621 539 L352 397
+    Q326 383 350 360 L582 360 Q625 360 648 330 L676 292
+    Q694 268 665 250 L628 227 Q604 213 588 274Z"
+    transform="translate(0 17)" fill="url(#chromeSide)" stroke="#090d1b" stroke-width="8" stroke-linejoin="round"/>
+  <!-- main face -->
+  <path d="M588 274 L307 274 Q262 274 235 309 L203 351 Q185 376 216 393
+    L474 522 Q506 539 477 563 L257 688 Q226 706 252 730 L292 764
+    Q315 784 346 766 L610 614 Q676 576 621 539 L352 397
+    Q326 383 350 360 L582 360 Q625 360 648 330 L676 292
+    Q694 268 665 250 L628 227 Q604 213 588 274Z"
+    fill="url(#chrome)" stroke="url(#neon)" stroke-width="5" stroke-linejoin="round"/>
+  <!-- bevel highlights -->
+  <path d="M588 274 L307 274 Q262 274 235 309 L203 351 Q185 376 216 393
+    L474 522" fill="none" stroke="#f4f7ff" stroke-width="5" opacity=".82" stroke-linecap="round"/>
+  <path d="M477 563 L257 688 Q226 706 252 730" fill="none" stroke="#e8f0ff" stroke-width="4" opacity=".72"/>
+  <path d="M350 360 L582 360 Q625 360 648 330 L676 292" fill="none" stroke="#fff" stroke-width="4" opacity=".72"/>
+  <path d="M352 397 L621 539 Q676 576 610 614 L346 766" fill="none" stroke="#10162a" stroke-width="10" opacity=".85"/>
+  <path d="M245 384 L471 496" fill="none" stroke="#171d32" stroke-width="3" opacity=".65"/>
+  <path d="M276 715 L485 594" fill="none" stroke="#d7e3fa" stroke-width="3" opacity=".5"/>
+</g>
+
+<!-- Crown, set above the S -->
+<g filter="url(#shadow)">
+  <path d="M266 278 L230 174 L307 219 L365 105 L418 214 L484 145 L504 235 L566 183 L551 284Z"
+        fill="url(#crownMetal)" stroke="url(#neon)" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M266 278 L230 174 L307 219 L365 105 L418 214 L484 145 L504 235 L566 183"
+        fill="none" stroke="#fff" stroke-width="3.5" opacity=".9"/>
+  <path d="M266 278 L551 284 L535 316 L285 309Z" fill="url(#chromeSide)" stroke="#d6caff" stroke-width="4"/>
+  <path d="M284 282 L536 288" stroke="#fff" stroke-width="3" opacity=".8"/>
+  <g fill="#e8dcff" stroke="#7544ce" stroke-width="3">
+    <path d="M365 198 L383 224 L365 250 L347 224Z"/>
+    <path d="M484 207 L498 228 L484 248 L470 228Z"/>
+    <path d="M307 204 L318 221 L307 237 L296 221Z"/>
+  </g>
+  <g fill="#27d7ff" opacity=".9">
+    <circle cx="365" cy="224" r="5"/><circle cx="484" cy="228" r="4"/>
+    <circle cx="307" cy="220" r="3.5"/>
+  </g>
+</g>
+
+<!-- Front half of the orbit: crisp, diagonal, luminous -->
+<path d="M122 574 C257 488 470 376 674 307 C727 289 747 314 708 350
+         C575 466 358 565 151 647"
+      fill="none" stroke="#6828ff" stroke-width="24" opacity=".38" filter="url(#bloom)"/>
+<path d="M122 574 C257 488 470 376 674 307 C727 289 747 314 708 350
+         C575 466 358 565 151 647"
+      fill="none" stroke="url(#neon)" stroke-width="8" stroke-linecap="round"/>
+<path d="M122 574 C257 488 470 376 674 307"
+      fill="none" stroke="#f7efff" stroke-width="2.5" opacity=".95"/>
+<path d="M151 647 C358 565 575 466 708 350"
+      fill="none" stroke="#22d8ff" stroke-width="2" opacity=".72"/>
+
+<!-- restrained star glints -->
+<g fill="#e9d8ff" filter="url(#softGlow)">
+  <path d="M167 280 l4 13 13 4 -13 4 -4 13 -4 -13 -13 -4 13 -4Z"/>
+  <path d="M644 500 l3 10 10 3 -10 3 -3 10 -3 -10 -10 -3 10 -3Z"/>
+  <circle cx="210" cy="445" r="3"/><circle cx="611" cy="215" r="2.5"/>
+</g>
+</svg>

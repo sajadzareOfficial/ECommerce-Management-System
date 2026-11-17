@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@custom-variant light (&:where(.light, .light *));
+@theme{
+
+  --color-DarkHeaderColor:#3a2a24;
+  --color-LightHeaderColor:#a4dceb;
+  --color-darkTitle:#d1d5dc;
+  --color-darkSubTitle :#99a1af;
+  --color-lightTitle:#0c0c0c;
+  --color-lightSubTitle :#23254e;
+
+}
+@utility flex-center {
+  @apply flex items-center justify-center;
+}
+@utility flex-col-center {
+  @apply flex flex-col justify-center items-center;
+}
+
+@utility bg-Dark-Gradiant{
+  @apply bg-transparent bg-linear-to-b from-[#30221D] to-[#050505]
+}
+@utility bg-Light-Gradiant{
+  @apply bg-transparent bg-linear-to-b from-[#ffffff] to-[#a4dceb]
+}
+
