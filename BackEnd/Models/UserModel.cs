@@ -7,8 +7,7 @@ namespace shoping
         public string Name { get; set; }
         public string Email { get; set; } 
         public string Password { get; set; }
-        // string pattern = "^[a-zA-Z0-9_-]+\.(jpg|png|gif)$";
-        // public string pattern { get; } = "^[a-zA-Z0-9_-]+\.(jpg|png|gif)$";
+        
         public string? Avatar
         {
             get;
@@ -16,7 +15,6 @@ namespace shoping
             set;
             
         } = "C:/Users/dark_lord/Desktop/FullStack__projects/ShopProject/FrontEnd/public/assets/icons/logo.png";
-
         public UserModel(string Name, string? Email, string Password,string? Avatar=null )
         {
            

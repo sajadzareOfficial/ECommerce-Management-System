@@ -1,5 +1,4 @@
-﻿using Azure;
-using Microsoft.AspNetCore.Http.HttpResults;
+﻿
 using Microsoft.AspNetCore.Mvc;
 using shoping.Models;
 
@@ -28,7 +27,7 @@ namespace shoping.Controllers
         }
 
         [HttpPost("AddProductCategory")]
-        public IActionResult Post([FromBody] AddProductTypeModel data)
+        public IActionResult Post([FromBody] AddProductCategoryModel data)
         {
             try
             {

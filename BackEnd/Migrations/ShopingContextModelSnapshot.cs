@@ -21,7 +21,7 @@ namespace shoping.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
-            modelBuilder.Entity("shoping.Models.AddProductTypeModel", b =>
+            modelBuilder.Entity("shoping.Models.AddProductCategoryModel", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -29,11 +29,11 @@ namespace shoping.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
-                    b.Property<string>("ProductCategoryItems")
+                    b.Property<string>("CategoryName")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<string>("ProductCategoryName")
+                    b.Property<string>("CategoryProps")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 

@@ -6,7 +6,7 @@ namespace shoping
     public class ShopingContext:DbContext
     {
         public DbSet<UserModel> User { get; set; }
-        public DbSet<AddProductTypeModel> Products { get; set; }
+        public DbSet<AddProductCategoryModel> Products { get; set; }
        
         public ShopingContext(DbContextOptions<ShopingContext> options) : base(options)
         {

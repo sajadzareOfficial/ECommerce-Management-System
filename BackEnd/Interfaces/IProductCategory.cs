@@ -7,6 +7,6 @@ namespace shoping.Interfaces
         // public List<string> Categories { get; set; } // a dropDown Items
         public int Id { get; set; }
         public string ProductCategoryName { set; get; }
-        public string ProductCategoryItems { set; get; }// a var => Dropdown items 
+        public string ProductCategoryProps { set; get; }// a var => Dropdown items 
     }
 }
