@@ -1,0 +1,5 @@
+<Solution>
+ <Project Path="Shop.Api/Api.csproj" />
+ <Project Path="Shop.Domain/Shop.Domain.csproj" Id="5d0825cb-38cd-429c-b91b-c4066b00c41b" />
+ <Project Path="Shop.Infrastructure/Shop.Infrastructure.csproj" Id="b9c080d2-7fa6-43a0-b2b6-b4c74af01757" />
+</Solution>
