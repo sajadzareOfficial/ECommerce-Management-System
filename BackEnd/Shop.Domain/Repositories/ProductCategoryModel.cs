@@ -12,6 +12,7 @@ namespace Shop.Domain.Repositories
         public ProductCategoryModel(string categoryName)
         {
             CategoryName = categoryName;
+            
         }
 
         public void Edit(string category)

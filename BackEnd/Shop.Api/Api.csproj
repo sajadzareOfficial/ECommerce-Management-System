@@ -7,16 +7,29 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.9" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.14">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
     <PackageReference Include="Swashbuckle.AspNetCore.Swagger" Version="11.0.1" />
     <PackageReference Include="Swashbuckle.AspNetCore.SwaggerGen" Version="11.0.1" />
     <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="11.0.1" />
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Shop2.Domain\Shop.Domain.csproj" />
-    <ProjectReference Include="..\Shop2.Infrastructure\Shop.Infrastructure.csproj" />
+    <ProjectReference Include="..\Shop.Domain\Shop.Domain.csproj" />
+    <ProjectReference Include="..\Shop.Infrastructure\Shop.Infrastructure.csproj" />
   </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Shop.Domain">
+      <HintPath>..\Shop.Infrastructure\bin\Debug\net10.0\Shop.Domain.dll</HintPath>
+    </Reference>
+    <Reference Include="Shop.Infrastructure">
+      <HintPath>..\Shop.Infrastructure\bin\Debug\net10.0\Shop.Infrastructure.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
 
   
 

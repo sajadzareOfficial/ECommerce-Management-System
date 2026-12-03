@@ -17,7 +17,8 @@ namespace Shop.Infrastructure.Mapping
 
         public void Configure(EntityTypeBuilder<ProductCategoryModel> builder)
         {
-            builder.
+            builder.Property(x => x.CategoryName).IsRequired();
+            builder.Property(x => x.CategoryName).HasMaxLength(255);
         }
     }
 }

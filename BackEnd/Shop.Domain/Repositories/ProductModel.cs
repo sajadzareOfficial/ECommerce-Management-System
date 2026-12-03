@@ -12,15 +12,14 @@ namespace Shop.Domain.Repositories
         public string ProductName { get; set; }
         public string ProductDescription { get; set; }
         public DateTime CreationTime { get; set; }
-        public ProductCategoryModel Category { get; set; }
+        public int CategoryId { get; set; }
+        public ProductCategoryModel? Category { get; set; }
 
-        public ProductModel(string name, string description, ProductCategoryModel category)
+        public ProductModel(string productName, string productDescription)
         {
-            ProductName = name;
-            ProductDescription = description;
-            Category= category;
+            ProductName = productName;
+            ProductDescription = productDescription;
             CreationTime = DateTime.Now;
-
         }
 
         public void Create(string name,string description )
@@ -44,6 +43,15 @@ namespace Shop.Domain.Repositories
         public void Restore()
         {
             IsRemoved= false;
+        }
+
+        public bool isDataTrue()
+        {
+            if ((string) ProductName != "" && (string) ProductDescription != ""  )
+            {
+                return true;
+            }
+            return false;
         }
 
     }

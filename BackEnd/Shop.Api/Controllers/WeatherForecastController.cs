@@ -1,26 +1,53 @@
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.IdentityModel.Tokens;
+using Shop.Domain.Repositories;
+using Shop.Infrastructure.Persistence;
 
 namespace Api.Controllers
 {
     [ApiController]
-    [Route("[controller]")]
+    [Route("/test")]
     public class WeatherForecastController : ControllerBase
     {
-        private static readonly string[] Summaries =
-        [
-            "Freezing", "Bracing", "Chilly", "Cool", "Mild", "Warm", "Balmy", "Hot", "Sweltering", "Scorching"
-        ];
+        private readonly ProductContext _context;
+        
 
-        [HttpGet(Name = "GetWeatherForecast")]
-        public IEnumerable<WeatherForecast> Get()
+        public WeatherForecastController(ProductContext context)
         {
-            return Enumerable.Range(1, 5).Select(index => new WeatherForecast
+            _context = context;
+            
+        }
+
+
+        [HttpGet()]
+        public async Task<IActionResult> Get([FromBody] ProductModel product)
+        {
+            if (!_context.Product.Any(x=>x.ProductName == "iphone 16"))
             {
-                Date = DateOnly.FromDateTime(DateTime.Now.AddDays(index)),
-                TemperatureC = Random.Shared.Next(-20, 55),
-                Summary = Summaries[Random.Shared.Next(Summaries.Length)]
-            })
-            .ToArray();
+                
+            }
+            else
+            {
+                if (product.isDataTrue())
+                {
+                    var a = new ProductModel(product.ProductName, product.ProductDescription);
+                    a.Category = new ProductCategoryModel("testCat1");
+                    a.CategoryId = 1;
+                    _context.Add(a);
+                    _context.SaveChanges();
+                }
+                else
+                {
+                    await Response.WriteAsync("not completed bro");
+                    // return NotFound("please add all field");
+                }
+                
+            }
+
+            // await Response.WriteAsync("salam");
+            // await _resp.WriteAsync("salam mmdd");
+            await Response.WriteAsync("ok broo");
+            return Ok("worked bro");
         }
     }
 }
